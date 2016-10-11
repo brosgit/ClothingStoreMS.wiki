@@ -1,4 +1,5 @@
-# Welcome to the Clothing store management system.
+## Welcome to the Clothing store management system.
+ClothingStoreMS is software that is intended to facilitate the work of staff in store.
 
 ## Business Requirements:
 * The seller has the ability to create a sales order in the store.
